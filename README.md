@@ -1,4 +1,4 @@
-# Bộ nhân mul16 – <Vu Thien Phuong>, <77482503645>
+# Lab 3 - Vu Thien Phuong - 77482503645 - repo bo nhan
 
 Repo `lab3-<MSSV>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
 
